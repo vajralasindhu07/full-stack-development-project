@@ -1,0 +1,38 @@
+<html>
+<head>
+    <style>
+        .registration-box {
+            background-color: purple; /* Background color for the box */
+            padding: 20px;
+            margin: 1in;
+            border-radius: 10px; /* Rounded corners */
+        }
+        .form-container {
+            background-color: violet; /* Background color for the form */
+            padding: 20px;
+            border-radius: 10px; /* Rounded corners */
+        }
+    </style>
+</head>
+<body bgcolor="violet">
+
+<div class="registration-box">
+    <center>
+        <div class="form-container">
+            <h2>Movie Registration Form</h2> <!-- Added heading here -->
+            <form name="register" action="register.jsp" method="post">
+                Enter Person Name: <input type="text" name="name"/><br>
+                Enter Person Username: <input type="email" name="uname"/><br>
+                Enter Person Password: <input type="password" name="password"/><br>
+                Choose the Gender: <input type="radio" name="pgender" value="male"/>Male
+                                   <input type="radio" name="gender" value="female"/>Female<br>
+                Enter Person Address: <input type="text" name="address"/><br>
+                Enter Person Phno: <input type="number" name="phone"/><br>
+                <input type="submit"/> <input type="reset"/>
+            </form>
+        </div>
+    </center>
+</div>
+
+</body>
+</html>
